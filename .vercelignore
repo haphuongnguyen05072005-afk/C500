@@ -1,0 +1,6 @@
+.git
+.openai
+dist
+drizzle
+site-version.tar.gz
+worker
